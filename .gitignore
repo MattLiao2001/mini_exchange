@@ -1,0 +1,9 @@
+build/
+out/
+.cache/
+.vscode/
+.idea/
+*.user
+*.log
+compile_commands.json
+
